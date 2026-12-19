@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:03:36",
+  "generated_at": "2026-12-19T21:14:43",
   "username": "studiohaetae",
   "followers": 218,
   "followers_history": [
@@ -337,7 +337,7 @@
       "permalink": "https://www.threads.com/@studiohaetae/post/Dc8br46mFWY",
       "text": "채널 11개를 28일 기준으로 합쳤습니다.\n조회수 68만 8천, 유효 시청시간 2,990시간입니다.\n\n나눠보면 조회 1회당 15.6초입니다.\n\n수익화 기준인 3,000시간을 이 비율로 채우려면 조회수가 69만 회 필",
       "views": 213,
-      "likes": 2,
+      "likes": 1,
       "replies": 0
     },
     {
@@ -621,7 +621,7 @@
     "today": {
       "replies": 0,
       "followups": 0,
-      "follows": 4
+      "follows": 7
     },
     "last7": [
       {
@@ -670,17 +670,17 @@
         "date": "2026-12-19",
         "replies": 0,
         "followups": 0,
-        "follows": 4,
+        "follows": 7,
         "followers": null
       }
     ],
     "last_run": {
       "outreach": "2026-10-11T21:10",
-      "followups": "2026-12-19T15:30",
-      "follows": "2026-12-19T17:23"
+      "followups": "2026-12-19T20:50",
+      "follows": "2026-12-19T19:45"
     },
     "alerts": [
-      "outreach 가 오늘 4판 빠졌다 (09:20 11:40 13:10 15:50). **매달린 판이 있으면 launchd 는 다음 회차를 조용히 건너뛴다** — ps 로 outreach.py 가 살아 있는지 봐라",
+      "outreach 가 오늘 5판 빠졌다 (09:20 11:40 13:10 15:50 18:30). **매달린 판이 있으면 launchd 는 다음 회차를 조용히 건너뛴다** — ps 로 outreach.py 가 살아 있는지 봐라",
       "답글이 7일 연속 0건이다. 후보 수집이 마른 건지 게이트가 다 막는 건지 launchd.outreach.out 의 '훑은 글 중 제외' 줄을 봐라."
     ],
     "runs_today": {
@@ -690,44 +690,45 @@
           "09:20",
           "11:40",
           "13:10",
-          "15:50"
+          "15:50",
+          "18:30"
         ]
       },
       "followups": {
-        "ran": 4,
+        "ran": 6,
         "missed": []
       },
       "follows": {
-        "ran": 3,
+        "ran": 4,
         "missed": []
       }
     },
     "follow_experiment": {
       "followers_delta_7d": 7,
-      "follows_7d": 62,
+      "follows_7d": 65,
       "replies_7d": 0,
       "note": "팔로우 대비 팔로워 증가. 답글과 섞여 있어 단독 인과는 못 본다"
     }
   },
-  "outreach_alert": "outreach 가 오늘 4판 빠졌다 (09:20 11:40 13:10 15:50). **매달린 판이 있으면 launchd 는 다음 회차를 조용히 건너뛴다** — ps 로 outreach.py 가 살아 있는지 봐라 / 답글이 7일 연속 0건이다. 후보 수집이 마른 건지 게이트가 다 막는 건지 launchd.outreach.out 의 '훑은 글 중 제외' 줄을 봐라.",
+  "outreach_alert": "outreach 가 오늘 5판 빠졌다 (09:20 11:40 13:10 15:50 18:30). **매달린 판이 있으면 launchd 는 다음 회차를 조용히 건너뛴다** — ps 로 outreach.py 가 살아 있는지 봐라 / 답글이 7일 연속 0건이다. 후보 수집이 마른 건지 게이트가 다 막는 건지 launchd.outreach.out 의 '훑은 글 중 제외' 줄을 봐라.",
   "errors": {
     "launchd.collect.err": "                                  ~^^^^^^^^^^^\nKeyError: 'post_id'\nTraceback (most recent call last):\n  File \"/Users/ralphpark/threads/th.py\", line 676, in <module>\n    cmd_insights()\n    ~~~~~~~~~~~~^^\n  File \"/Users/ralphpark/threads/th.py\", line 222, in cmd_insights\n    r = call(\"GET\", \"%s/insights\" % h[\"post_id\"],\n                                    ~^^^^^^^^^^^\nKeyError: 'post_id'\n실패 clue30.analytics.json — HTTP Error 401: Unauthorized\n실패 tarot.analytics.json — HTTP Error 401: Unauthorized\n"
   },
   "run_log_tail": [
-    "[2026-12-19 17:20:26] outreach: follow: 검색: 구독자 정체",
-    "[2026-12-19 17:20:55] outreach: follow: 검색: 애드센스 승인",
-    "[2026-12-19 17:21:22] outreach: follow: 검색: 유튜브 구독자",
-    "[2026-12-19 17:21:47] outreach: follow: 후보 계정 8명",
-    "[2026-12-19 17:22:24] outreach: follow: 프로필 8개 확인 — 팔로워 큰 순으로 진행",
-    "[2026-12-19 17:22:31] outreach: follow: 팔로우 @jayde_song (팔로워 607명)",
-    "[2026-12-19 17:23:34] outreach: follow: 팔로워 430명 @miracle_yooni — 기준(500) 미달, 건너뜀",
-    "[2026-12-19 17:23:34] outreach: follow: 팔로워 73명 @c__seongjin — 기준(500) 미달, 건너뜀",
-    "[2026-12-19 17:23:34] outreach: follow: 팔로워 22명 @kkonyangtoon — 기준(500) 미달, 건너뜀",
-    "[2026-12-19 17:23:34] outreach: follow: 팔로워 13명 @threelight_studio — 기준(500) 미달, 건너뜀",
-    "[2026-12-19 17:23:34] outreach: follow: 팔로워 9명 @lodgernine — 기준(500) 미달, 건너뜀",
-    "[2026-12-19 17:23:34] outreach: follow: 팔로워 1명 @jason.lee.73 — 기준(500) 미달, 건너뜀",
-    "[2026-12-19 17:23:34] outreach: follow: 팔로워 1명 @ratsurpando — 기준(500) 미달, 건너뜀",
-    "[2026-12-19 17:23:34] outreach: follow: 이번 회차 1명 · 오늘 누적 4/20",
-    "[2026-12-19 17:23:34] outreach: follow: ego 창 닫음"
+    "[2026-12-19 19:42:05] outreach: follow: 프로필 8개 확인 — 팔로워 큰 순으로 진행",
+    "[2026-12-19 19:42:11] outreach: follow: 팔로우 @tiptime7007 (팔로워 3,826명)",
+    "[2026-12-19 19:43:38] outreach: follow: 팔로우 @tastedori11 (팔로워 2,908명)",
+    "[2026-12-19 19:44:30] outreach: follow: 팔로우 @victory_lotto (팔로워 895명)",
+    "[2026-12-19 19:45:38] outreach: follow: 팔로워 296명 @polpolu0 — 기준(500) 미달, 건너뜀",
+    "[2026-12-19 19:45:38] outreach: follow: 팔로워 197명 @youngnae_shin — 기준(500) 미달, 건너뜀",
+    "[2026-12-19 19:45:38] outreach: follow: 팔로워 111명 @_frompsyche — 기준(500) 미달, 건너뜀",
+    "[2026-12-19 19:45:38] outreach: follow: 팔로워 13명 @threelight_studio — 기준(500) 미달, 건너뜀",
+    "[2026-12-19 19:45:38] outreach: follow: 팔로워 1명 @ratsurpando — 기준(500) 미달, 건너뜀",
+    "[2026-12-19 19:45:38] outreach: follow: 이번 회차 3명 · 오늘 누적 7/20",
+    "[2026-12-19 19:45:38] outreach: follow: ego 창 닫음",
+    "[2026-12-19 20:30:00] 큐가 비었다. 게시하지 않음.",
+    "[2026-12-19 20:50:09] outreach: followup: 계정 확인: @studiohaetae",
+    "[2026-12-19 20:50:15] outreach: followup: 되물음 후보 0건 (이미 답한 것 제외)",
+    "[2026-12-19 20:50:16] outreach: followup: ego 창 닫음"
   ]
 }
