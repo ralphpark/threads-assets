@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:42:46",
+  "generated_at": "2026-12-21T11:41:47",
   "username": "studiohaetae",
   "followers": 222,
   "followers_history": [
@@ -676,7 +676,7 @@
     ],
     "last_run": {
       "outreach": "2026-10-11T21:10",
-      "followups": "2026-12-21T09:00",
+      "followups": "2026-12-21T11:20",
       "follows": "2026-12-21T10:34"
     },
     "alerts": [
@@ -690,7 +690,7 @@
         ]
       },
       "followups": {
-        "ran": 1,
+        "ran": 2,
         "missed": []
       },
       "follows": {
@@ -710,11 +710,6 @@
     "launchd.collect.err": "                                  ~^^^^^^^^^^^\nKeyError: 'post_id'\nTraceback (most recent call last):\n  File \"/Users/ralphpark/threads/th.py\", line 676, in <module>\n    cmd_insights()\n    ~~~~~~~~~~~~^^\n  File \"/Users/ralphpark/threads/th.py\", line 222, in cmd_insights\n    r = call(\"GET\", \"%s/insights\" % h[\"post_id\"],\n                                    ~^^^^^^^^^^^\nKeyError: 'post_id'\n실패 clue30.analytics.json — HTTP Error 401: Unauthorized\n실패 tarot.analytics.json — HTTP Error 401: Unauthorized\n"
   },
   "run_log_tail": [
-    "[2026-12-21 10:34:42] outreach: follow: 팔로워 327명 @ju___it.pick — 기준(500) 미달, 건너뜀",
-    "[2026-12-21 10:34:42] outreach: follow: 팔로워 229명 @choice_301 — 기준(500) 미달, 건너뜀",
-    "[2026-12-21 10:34:42] outreach: follow: 팔로워 154명 @tantan_cg_academy — 기준(500) 미달, 건너뜀",
-    "[2026-12-21 10:34:42] outreach: follow: 팔로워 132명 @kia_dongwoo — 기준(500) 미달, 건너뜀",
-    "[2026-12-21 10:34:42] outreach: follow: 팔로워 119명 @_frompsyche — 기준(500) 미달, 건너뜀",
     "[2026-12-21 10:34:42] outreach: follow: 팔로워 111명 @qplm0768 — 기준(500) 미달, 건너뜀",
     "[2026-12-21 10:34:42] outreach: follow: 팔로워 46명 @baek_24_tv — 기준(500) 미달, 건너뜀",
     "[2026-12-21 10:34:42] outreach: follow: 팔로워 27명 @5wholife_ — 기준(500) 미달, 건너뜀",
@@ -724,6 +719,11 @@
     "[2026-12-21 10:34:42] outreach: follow: 이번 회차 1명 · 오늘 누적 1/20",
     "[2026-12-21 10:34:42] outreach: follow: ego 창 닫음",
     "[2026-12-21 10:42:46] digest 갱신: 팔로워 222 · 미답변 14건 · 큐 0개 · 오늘 답글 0 · 되물음 0 · 팔로우 1 · !! 답글이 6일 연속 0건이다. 후보 수집이 마른 건지 게이트가 다 막는 건지 launchd.outreach.out 의 '훑은 글 중 제외' 줄을 봐라.",
-    "[2026-12-21 10:42:46] agent: 보류 유지 14건 — 재평가 안 함 (@habitus_lens, @dino.seed, @unprototypeart, @d_u_n_2_, @juvin950). 다시 보려면 --recheck-all"
+    "[2026-12-21 10:42:46] agent: 보류 유지 14건 — 재평가 안 함 (@habitus_lens, @dino.seed, @unprototypeart, @d_u_n_2_, @juvin950). 다시 보려면 --recheck-all",
+    "[2026-12-21 10:43:39] digest 갱신: 팔로워 222 · 미답변 14건 · 큐 0개 · 오늘 답글 0 · 되물음 0 · 팔로우 1 · !! 답글이 6일 연속 0건이다. 후보 수집이 마른 건지 게이트가 다 막는 건지 launchd.outreach.out 의 '훑은 글 중 제외' 줄을 봐라.",
+    "[2026-12-21 10:43:39] agent: 자동 답글 0건 · 신규 판정 대상 없음",
+    "[2026-12-21 11:20:09] outreach: followup: 계정 확인: @studiohaetae",
+    "[2026-12-21 11:20:15] outreach: followup: 되물음 후보 0건 (이미 답한 것 제외)",
+    "[2026-12-21 11:20:15] outreach: followup: ego 창 닫음"
   ]
 }
